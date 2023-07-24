@@ -1,4 +1,4 @@
-# Figma Assets to Github Export Plugin
+### Figma Assets to Github Export Plugin
 
 A plugin that makes it simple to export an entire assets library (icons, illustrations, etc) from figma to a Github repository.
 
