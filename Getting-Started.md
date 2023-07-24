@@ -2,6 +2,8 @@
 
 @TODO
 
+---
+
 ### Creating a Personal Access Token
 
 - Open [Github Developer Settings](https://github.com/settings/tokens) page
