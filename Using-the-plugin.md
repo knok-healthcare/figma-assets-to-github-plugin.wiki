@@ -17,3 +17,7 @@ In the Github tab we can configure the repository that will receive the assets e
 - **Destination folder:** The folder inside the repository that should contain the exported assets
 - **Github Personal Access Token:** A token with write access to the specified repository. ([How to create a PAT](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started#creating-a-personal-access-token))
   - ⚠️ The plugin **only** uses this token to call the Github API.
+
+---
+
+Previous chapter: [Getting Started](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started)
