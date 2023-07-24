@@ -19,7 +19,7 @@ This simple "close" icon can quickly scale to **more than 20 variations**, each 
 
 ---
 
-### Table of Contents
+### Documentation
 
 1. [Getting Started](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started)
 2. [Using the plugin](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Using-the-plugin)
