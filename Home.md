@@ -16,3 +16,10 @@ When working with a library of assets that is rapidly growing, exporting assets 
    - Have different variations based on the language of the country where the icon is being seen ("left-to-right" and "right-to-left")
 
 This simple "close" icon can quickly scale to **more than 20 variations**, each one needing to be exported.
+
+---
+
+### Table of Contents
+
+1. [Getting Started](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started)
+2. [Using the plugin](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Using-the-plugin)
