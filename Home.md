@@ -8,9 +8,7 @@ A plugin that makes it simple to export an entire assets library (icons, illustr
 
 ### Motivation
 
-When working with a library of assets that is rapidly growing, exporting assets starts consuming a reasonable amount of time.
-
-Consider this simple example: 
+When working with a library of assets that is rapidly growing, exporting assets starts consuming a reasonable amount of time. Consider this simple example: 
  - The "close" icon (usually represented by an X) can:
    - Be represented in multiple sizes: 16px, 20px, 24px and 32px.
    - Be drawn in multiple "styles": Filled, Outlined, etc.
