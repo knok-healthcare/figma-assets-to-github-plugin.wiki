@@ -4,4 +4,8 @@
 
 ### Creating a Personal Access Token
 
-@TODO
+- Open [Github Developer Settings](https://github.com/settings/tokens) page
+- Click "Generate new token" button
+- When creating the token, define the Github repository/repositories that you want the plugin to be able to access
+   - The token should be created with write permissions as the plugin needs these permissions to commit the assets to a branch and open pull requests.
+- Save the Personal Access Token as it won't appear again in Github
