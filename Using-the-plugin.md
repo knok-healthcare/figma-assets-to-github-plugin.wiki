@@ -16,4 +16,4 @@ In the Github tab we can configure the repository that will receive the assets e
 - **Base branch:** The branch that will be targeted by the Pull Request created by the plugin
 - **Destination folder:** The folder inside the repository that should contain the exported assets
 - **Github Personal Access Token:** A token with write access to the specified repository. ([How to create a personal access token](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started#creating-a-personal-access-token))
-
+  - ⚠️ The plugin **only** uses this token to call the Github API.
