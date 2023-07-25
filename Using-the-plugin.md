@@ -10,7 +10,6 @@ Currently the plugin supports exporting assets directly as "SVG" or "Vue Compone
 
 ![Github tab](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/66bae75e-b086-4c68-bf09-87862ad49aa0) 
 
-In the Github tab we can configure the repository that will receive the assets exported from Figma:
 - **Repository owner:** The username of the Github account that "owns" the repository. (This can be a personal account or organization)
 - **Repository name:** The Github repository that will receive the assets
 - **Base branch:** The branch that will be targeted by the Pull Request created by the plugin
