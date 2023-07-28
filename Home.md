@@ -15,7 +15,7 @@ When working with a library of assets that is rapidly growing, exporting assets 
    - Have different colors based on where it is used.
    - Have different variations based on the language of the country where the icon is being seen ("left-to-right" and "right-to-left")
 
-This simple "close" icon can quickly scale to **more than 20 variations**, each one needing to be exported.
+This simple "close" icon can quickly scale to **more than 20 variations**, each one needing to be exported manually.
 
 ---
 
