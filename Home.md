@@ -28,6 +28,6 @@ This simple "close" icon can quickly scale to **more than 20 variations**, each 
 
 <div align="center">
 
-![FigmaPluginIcon_favicon_64](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/b858416c-cad1-49ac-aad6-b002342b8389)
+![Plugin icon 64x64px](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/b858416c-cad1-49ac-aad6-b002342b8389)
 
 </div>
