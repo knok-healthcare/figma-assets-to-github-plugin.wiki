@@ -1,4 +1,4 @@
-## Concept
+### Concept
 
 A plugin that makes it simple to export an entire assets library (icons, illustrations, etc) from Figma to a Github repository.
 
