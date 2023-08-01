@@ -34,4 +34,15 @@ After defining how you want the assets to be exported and the Github repository 
 
 ---
 
-Previous chapter: [Getting Started](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started)
+**Previous Chapters**
+
+1. [Home](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki)
+2. [Getting Started](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started)
+
+---
+
+<div align="center">
+
+![Plugin icon 64x64px](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/b858416c-cad1-49ac-aad6-b002342b8389)
+
+</div>
