@@ -1,4 +1,4 @@
-## Configuration
+## Plugin settings
 
 ### Export format
 
@@ -6,7 +6,7 @@ Currently the plugin supports exporting assets directly as "SVG" or "Vue Compone
 - **Exporting icons as SVG**: Icons won't be grouped and will be exported as individual files.
 - **Exporting icons as Vue Components:** Icons are grouped by name and allow to specify a secondary Figma board with RTL variants
 
-### Github settings
+### Github config
 
 ![Github tab](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/66bae75e-b086-4c68-bf09-87862ad49aa0) 
 
