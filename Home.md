@@ -1,4 +1,4 @@
-### Concept
+## Concept
 
 A plugin that makes it simple to export an entire assets library (icons, illustrations, etc) from Figma to a Github repository.
 
@@ -23,3 +23,11 @@ This simple "close" icon can quickly scale to **more than 20 variations**, each 
 
 1. [Getting Started](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Getting-Started)
 2. [Using the plugin](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Using-the-plugin)
+
+---
+
+<div align="center">
+
+![FigmaPluginIcon_favicon_64](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/b858416c-cad1-49ac-aad6-b002342b8389)
+
+</div>
