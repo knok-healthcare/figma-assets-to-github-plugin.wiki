@@ -32,3 +32,11 @@
 ---
 
 Next chapter: [Using the plugin](https://github.com/knok-healthcare/figma-assets-to-github-plugin/wiki/Using-the-plugin)
+
+---
+
+<div align="center">
+
+![Plugin icon 64x64px](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/b858416c-cad1-49ac-aad6-b002342b8389)
+
+</div>
