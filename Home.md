@@ -17,6 +17,8 @@ When working with a library of assets that is rapidly growing, exporting assets 
 
 This simple "close" icon can quickly scale to **more than 20 variations**, each one needing to be exported manually.
 
+This plugin aims to ease this process - allowing teams to export all icons and their variations directly from Figma to a Github repository. The exported icons will be grouped by their variations so that whenever we want to use, for example, the "Close" icon we can do it as follows: `<CloseIcon :size="24" :type="Filled" />` and the correct variation will be rendered in its place.
+
 ---
 
 **Next Chapters**
