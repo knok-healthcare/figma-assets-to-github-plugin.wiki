@@ -30,6 +30,6 @@ This plugin aims to ease this process - allowing teams to export all icons and t
 
 <div align="center">
 
-![Plugin icon 64x64px](https://github.com/knok-healthcare/figma-assets-to-github-plugin/assets/24235108/b858416c-cad1-49ac-aad6-b002342b8389)
+![Plugin icon 64x64px](https://github.com/knok-healthcare/figma-assets-to-github-plugin/raw/master/assets/icons/icon-64.svg)
 
 </div>
